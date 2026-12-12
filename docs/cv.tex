@@ -1,0 +1,383 @@
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt} 
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=0.7cm}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.5in}
+%\addtolength{\evensidemargin}{-0.5in}
+%\addtolength{\textwidth}{1in}
+\usepackage[most]{tcolorbox}
+\tcbset{
+	frame code={}
+	center title,
+	left=0pt,
+	right=0pt,
+	top=0pt,
+	bottom=0pt,
+	colback=gray!20,
+	colframe=white,
+	width=\dimexpr\textwidth\relax,
+	enlarge left by=-2mm,
+	boxsep=4pt,
+	arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{:\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1},\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#4}} \\
+        \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}
+\begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textit{\footnotesize{#3}} \\
+    \footnotesize{\textit{#2}} & \footnotesize{#4}
+\end{tabular*}
+\vspace{-2.4mm}
+}
+
+\newcommand{\resumePublicationListStart}{
+  \begin{enumerate}[leftmargin=3ex, label={[\arabic*]}, noitemsep, labelsep=1.2mm]
+}
+
+\newcommand{\resumePublicationListEnd}{
+  \end{enumerate}\vspace{-2mm}
+}
+
+\newcommand{\resumePubItem}[1]{
+  \item{
+    #1 \vspace{-0.5mm}
+  }
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+\renewcommand{\labelitemii}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcommand{\resumeReference}[5]{
+    \vspace{1mm}
+    \textbf{#1}\\[-1mm]
+    \textit{\footnotesize #2}\\[-1mm]
+    \textit{\footnotesize #3}\\[1mm]
+    \small
+    \textbf{Email:} #4 \hspace{1cm}
+    \textbf{Phone:} #5
+    \normalsize
+    \vspace{2mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+\newcommand{\name}{Arham Aneeq} % Your Name
+\newcommand{\course}{B.Tech} % Your Course
+\newcommand{\linkedin}{arhamaneeq} %linkedin
+
+
+
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+%----------HEADING-----------------
+\begin{tabularx}{\textwidth}{@{}X r c@{}}
+    \begin{tabular}[t]{@{}l@{}}
+        \textbf{\LARGE \name}\\
+        Roll No.:\roll\\
+        \course\\
+        Metallurgical Engineering \& Materials Science\\
+        Indian Institute Of Technology, Indore
+    \end{tabular}
+    &
+    \begin{tabular}[t]{@{}r@{}}
+        +91-\phone\\
+        \href{mailto:\emaila}{\emaila}\\
+        \href{mailto:\emailb}{\emailb}\\
+        \href{https://github.com/arhamaneeq}{github.com/arhamaneeq}\\
+        \href{https://www.linkedin.com/in/\linkedin/}{linkedin.com/in/\linkedin}
+    \end{tabular}
+    &
+    \raisebox{-1.5cm}{\includegraphics[width=2.4cm,clip]{IITI Logo - Refined.jpg}}
+\end{tabularx}
+
+
+
+
+\section{Education}
+\setlength{\tabcolsep}{5pt} % Default value: 6pt
+% \renewcommand{\arraystretch}{1.1} % Default value: 1
+\small{\begin{tabularx}
+{\dimexpr\textwidth-3mm\relax}{|l|X|c|c|}
+  \hline
+  \textbf{Degree/Certificate } & \textbf{Institute/Board} & \textbf{CGPA/Percentage} & \textbf{Year}\\
+  \hline
+  B.Tech. Major & Indian Institute of Technology Indore& (Current) & 2024-Present\\
+
+  \hline
+  B.Tech. Minor (Liberal Arts) & Indian Institute of Technology Indore&(Current) & 2024-Present\\
+
+ %Optional
+  \hline
+  AS\&AL & Cambridge AS\&AL & 2A*s, 4As & 2023 \\
+  \hline
+  IGCSE & Cambridge IGCSE w/ ICE  & 6A*s, 2As & 2021 \\
+  \hline
+\end{tabularx}}
+\vspace{-2mm}
+
+\section{Publications and Conferences}
+%\vspace{-0.4mm}
+\resumePublicationListStart
+
+  \resumePubItem{
+    \textbf{Modelling Elastic Moduli in $\gamma'$-Ni$_3$(Al, X) via a CALPHAD Approach}: 
+    Arham Aneeq, KV Vamsi (ASME IMECE India 2026, Accepted)
+  }
+
+\resumePublicationListEnd
+%\vspace{-5.5mm}
+
+%-----------EXPERIENCE-----------------
+\section{Research \& Industry Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Virtual Alloys, Modelling, Simulation, and Informatics Group}{IIT Indore, Dr KV Vamsi Research Group}
+      {Project Assistant}{Oct. 2025 - Present}
+      \resumeItemListStart
+    \item {Phenomenological strength modelling for $\gamma$/$\gamma'$ Ni-, and Co-based superalloys}
+    \item {Developed a DFT–CALPHAD framework for composition-dependent elastic properties of $\gamma'-Ni_3(Al,X)$, using SQS-based first-principles calculations and Redlich–Kister modelling of elastic stiffness and moduli.}
+    \item {Developed a computational Peierls–Nabarro framework for dislocation-core structure for estimation of Peierls stress of extended dislocations in FCC compositions.}
+    % \item {More work done } .....
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {KPMG India}{Nesco Centre, Mumbai}
+      {Digital Cloud Solutions Intern}{Jun. 2025}
+      \resumeItemListStart
+        \item {Worked on data analytics and visualization tasks, including building dashboards and querying structured databases to support internal reporting and analysis.}
+    \resumeItemListEnd
+    
+    % \resumeSubheading
+    %   {Company A}{Bengaluru, India}
+    %   {API Developer \& Machine Learning Intern}{May. 2018 - Jul. 2018}
+    %   \resumeItemListStart
+    % \item {XXXXXXXXXXXXXXX}
+    %     \item {YYYYYYYYYYYYYYYYYY}
+    % \resumeItemListEnd
+      
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+\section{Technical Skills}
+\vspace{1mm}
+ \resumeHeadingSkillStart
+  \resumeSubItem{Programming} % Category
+    {Python (scientific computing, materials informatics), C++ (CUDA*, SDL2*), Rust*}
+ \resumeSubItem{Machine Learning \& Data Analysis} % Category
+    {PyTorch, Scikit-learn} % Skills
+ \resumeSubItem{Systems \& Devtools} % Category
+    {Linux, Git, LaTeX, WSL, Regex} % Skills   
+    \hfill \textit{\footnotesize{* Elementary proficiency}} \hspace{3mm}
+\resumeSubItem{Experimental}
+    {SEM*, XRD*. Hardness Testing*, Optical Microscopy, Sample Preparation}
+    \hfill \textit{\footnotesize{* Familiar}}  \hspace{3mm}
+\resumeSubItem{Computational Materials}
+    {Thermo-Calc, LAMMPS}
+ \resumeSubItem{Quantum Computing \& Algorithms} % Category
+    {Qiskit, Pennylane} % Skills
+%  \resumeSubItem{Tools/Frameworks} % Category
+%     {Keras, Tensorflow, Pytorch*, ROS, OpenCV}
+%  \resumeSubItem{Operating Systems}
+%  {Windows, Linux*} 
+ \resumeHeadingSkillEnd
+
+% \vspace{-5.5}
+%-----------PROJECTS-----------------
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProject
+      {Synthesis \& Analysis of Cu-ODS Alloys} %Project Name
+      {Course Project — MM210 Powder Metallurgy \& Additive Manufacturing, under Prof Vinod Kumar} %Project Name, Location Name
+      {Mar. 2026 - Apr. 2026} %Event Dates 
+      {} %Website
+      \resumeItemListStart
+        \item {Synthesized Cu–Al$_2$O$_3$ oxide-dispersion strengthened composites and studied the effect of oxide loading on electrical conductivity.}
+        \item {Characterized microstructure and properties using XRD, SEM, hardness, and conductivity measurements.}
+    \resumeItemListEnd
+    
+    \resumeProject
+      {Quantum Optimization of Lattice Protein Folding via VQE} %Project Name
+      {IISc Bangalore $\times$ Qiskit Fall Fest - IBM $\times$ Cleveland Clinic PS (Winner)} %Project Name, Location Name
+      {Nov. 2025} %Event Dates 
+      {\href{https://github.com/arhamaneeq/qc-EigenFold.git}{GitHub}} %Website
+      \resumeItemListStart
+        \item {Formulated lattice protein folding as a QUBO and mapped it to a Pauli Hamiltonian for quantum simulation.}
+        \item {Implemented a Qiskit VQE workflow (TwoLocal, COBYLA) to study folding states across sc, bcc, and fcc lattices.}
+    \resumeItemListEnd
+
+    \resumeProject
+      {Monte Carlo Simulation of Lattice Phase Transitions} %Project Name
+      {Course project — MM223 Statistical Mechanics for Materials Science, under Prof Ranjith Kumar} %Project Name, Location Name
+      {Sept. 2025} %Event Dates
+      {\href{https://github.com/arhamaneeq/ms-PhaseSim.git}{GitHub}} %Website
+      \resumeItemListStart
+        \item {Developed a grand-canonical Metropolis Monte Carlo simulator for vapor-liquid phase transitions near the critical point.}
+        \item {Accelerated simulations using C++17 and CUDA with checkerboard decomposition for large-scale GPU-parallel lattice updates.}
+    \resumeItemListEnd
+
+    \resumeProject
+      {ML Prediction of Electrochemical Properties in NaSICON Cathodes} %Project Name
+      {IIT Indore Summer of Code, Materials Science Domain -- 2nd Place Winner} %Project Name, Location Name
+      {Jun. 2025 -- Jul. 2025} %Event Dates
+      {\href{https://github.com/arhamaneeq/iitisoc-NaSICON-Regression.git}{GitHub}} %Website
+      \resumeItemListStart
+        \item {Built a materials-informatics pipeline using Materials Project data to generate electrochemical targets for NaSICON compounds.}
+        \item {Trained neural-network regressors on MAGPIE descriptors, outperforming SVR baselines and validating predictions through residual analysis.}
+    \resumeItemListEnd
+\vspace{-5.5mm}
+
+
+\section{Key courses taken}
+\resumeHeadingSkillStart
+ \resumeSubItem{ Computational \& Mathematical Methods } % Category
+    {(MM223) Statistical Mechanics for Materials Science, (MA102N) Linear Algebra, (MM221) Finite Element Simulations in Materials, (MM226) Materials Informatics, (MA204N) Numerical Methods}
+\resumeSubItem{ Theoretical Foundations of Materials }
+ {Thermodynamics of Materials (MM219), Physics of Materials (MM211), Mechanical Behaviour of Materials (MM215), Diffusion in Solids (MM230), Thin Film Technology (MM232), Ceramic Science and Technology (MM228),}
+%  \resumeSubItem{Electrical and Electronics} % Category
+%     {Advanced Control Systems, Digital Systems, Microprocessors} % Skills
+\resumeSubItem{ Ongoing Courses}
+    {(MM309) Computational Methods for Materials, (MM311) Optical and Magnetic Properties of Materials, (MM321) Mechanical Behaviour of Materials at Nanoscale}
+ \resumeHeadingSkillEnd
+
+
+\section{Positions of Responsibility}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+\resumePOR{Devices Lead} % Position
+    {Quantum Computing Club, IIT Indore} %Club,Event
+    {Apr. 2026 - Present} %Tenure Period
+\resumePOR{President} % Position
+    {Quantum Computing Club, IIT Indore} %Club,Event
+    {Apr. 2025 - Apr. 2026} %Tenure Period
+\resumePOR{Member} % Position
+    {Literary Club, IIT Indore} %Club,Event
+    {Aug. 2024 - Present} %Tenure Period
+\resumeSubHeadingListEnd
+\vspace{-4mm}
+
+
+\section{Achievements}
+\vspace{-0.2mm}
+\resumeSubHeadingListStart
+\resumePOR{3rd Place}
+    { Peaked Qubits Track, BlueQubit, MIT iQuHack}
+    {2026}
+\resumePOR{Winner} % Award
+    { Protein Folding Prompt, IBM $\times$ Cleveland Clinic QFF, IISc $\times$ Qiskit FallFest} % Event
+    {2025} %Event Year
+\resumePOR{2nd Place}{ IITI Summer of Code (IITI-SoC), Materials Science Domain}{2025}
+\resumePOR{Distinction}{Cambridge ICE}{2021}
+
+\resumeSubHeadingListEnd
+
+ \section{Selected Writing}
+\resumeHeadingSkillStart
+ \resumeSubItem{ Hamiltonians, Headlines, and Hype (2026)} % Category
+    {Essay on quantum finance claims, NISQ limitations, and technology hype cycles. Published on Medium \href{https://medium.com/qc-iit-indore/hamiltonians-headlines-and-hype-f3ba74ef4bd3}{(Link)}}
+\resumeSubItem{ On Losing Voice (2026)}
+    {Personal essay on authorship, writing, and the effects of generative AI on creative agency. 
+    Published on Medium \href{https://medium.com/@arhamaneeq/on-losing-voice-dbf223e45edf}{(Link)}
+}
+\resumeHeadingSkillEnd
+% \vspace{-2mm}
+\hspace*{-5mm}
+
+%-----------REFERENCES-----------------
+\section{References}
+
+\resumeReference
+    {Prof. Venkata Vamsi Koruprolu}
+    {Department of Metallurgical Engineering \& Materials Science}
+    {Indian Institute of Technology Indore}
+    {kvvamsi@iiti.ac.in}
+    {}
+
+%-------------------------------------------
+\rule{1.035\textwidth}{0.1mm}
+\end{document}
